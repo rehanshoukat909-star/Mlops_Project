@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+pydantic
+pdfplumber
+python-dotenv
+pytest
+httpx
+fastapi[all]
